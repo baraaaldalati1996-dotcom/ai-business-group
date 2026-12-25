@@ -1,0 +1,67 @@
+const T={
+de:{eyebrow:"AI TRADING & MARKET INTELLIGENCE",headline:"Märkte verstehen. Risiken bewusst steuern.",intro:"AI Business Group bündelt Marktinformationen, verständliche Analysen und digitale Werkzeuge in einem persönlichen Kundenbereich.",cta:"Zugang erstellen",platform:"PLATTFORM",heroNote:"Analysen und Lerninhalte – keine Verwahrung von Kundengeldern und keine automatische Orderausführung.",m1:"Marktübersicht",d1:"Ein zentraler Überblick über ausgewählte Märkte und wichtige Entwicklungen.",m2:"KI-Research",d2:"Strukturierte Analysen und Szenarien mit transparenten Annahmen und Risikohinweisen.",m3:"Kundenbereich",d3:"Ein geschützter Bereich für Profil, Inhalte und später ein verwaltetes Abonnement.",risk:"Risikohinweis: Inhalte dieser Vorschau sind keine Anlageberatung und keine Aufforderung zum Kauf oder Verkauf von Finanzinstrumenten. Es werden hier keine echten Marktdaten oder Handelssignale bereitgestellt.",regTitle:"Konto erstellen",regDesc:"Registriere dich mit deiner E-Mail-Adresse. Bestätige gegebenenfalls den Link in deinem Postfach.",first:"Vorname",last:"Nachname",country:"Land",password:"Passwort",privacy:"Ich habe die Datenschutzhinweise gelesen.",terms:"Ich akzeptiere die Nutzungsbedingungen.",create:"Konto sicher erstellen",already:"Schon ein Konto?",toLogin:"Zum Login",loginTitle:"Kunden-Login",loginDesc:"Melde dich mit deinem registrierten Konto an.",demoLogin:"Anmelden",dashTitle:"Dein Dashboard",demoMode:"Demomodus – keine echten Kontodaten",logout:"Abmelden",account:"Kontostatus",demo:"Demo",subscription:"Abonnement",notActive:"Nicht aktiv",market:"Marktdaten",placeholder:"Noch nicht verbunden",coming:"Analysebereich – noch nicht verbunden.",dashRisk:"Dies ist ausschließlich eine Oberflächen-Demo. Es gibt keine echte Anmeldung, keine Speicherung, keine Zahlungsfunktion und keine Handelsausführung.",footer:"AI Business Group · Plattformvorschau. Vor einem öffentlichen Angebot sind unter anderem Datenschutz, Vertragsunterlagen, Sicherheitsprüfung und die mögliche Erlaubnispflicht von Finanzdienstleistungen rechtlich zu klären."},
+en:{eyebrow:"AI TRADING & MARKET INTELLIGENCE",headline:"Understand markets. Manage risk consciously.",intro:"AI Business Group brings market information, clear analysis and digital tools together in one personal client area.",cta:"Create access",platform:"PLATFORM",heroNote:"Research and educational content — no custody of client funds and no automatic order execution.",m1:"Market overview",d1:"A central overview of selected markets and important developments.",m2:"AI research",d2:"Structured analysis and scenarios with transparent assumptions and risk notes.",m3:"Client area",d3:"A protected area for your profile, content and a future subscription.",risk:"Risk notice: This preview is not investment advice or a solicitation to buy or sell financial instruments. No live market data or trading signals are provided.",regTitle:"Create account",regDesc:"This preview does not collect real registration data.",first:"First name",last:"Last name",country:"Country",password:"Password",privacy:"I have read the privacy notice.",terms:"I accept the terms of use.",create:"Try preview",already:"Already have an account?",toLogin:"Log in",loginTitle:"Client login",loginDesc:"Real login will only be enabled after a secure backend service is configured.",demoLogin:"Open demo dashboard",dashTitle:"Your dashboard",demoMode:"Demo mode — no real account data",logout:"Log out",account:"Account status",demo:"Demo",subscription:"Subscription",notActive:"Not active",market:"Market data",placeholder:"Not connected yet",coming:"Analysis area — not connected yet.",dashRisk:"This is a user-interface demo only. There is no real registration, data storage, payment function or trade execution.",footer:"AI Business Group · Platform preview. Before public launch, privacy, contract documents, security testing and any licensing requirements for financial services must be reviewed."},
+ar:{eyebrow:"الذكاء الاصطناعي للتداول وتحليل الأسواق",headline:"افهم الأسواق. وأدر المخاطر بوعي.",intro:"تجمع مجموعة AI Business Group معلومات الأسواق والتحليلات الواضحة والأدوات الرقمية في مساحة خاصة بالعملاء.",cta:"إنشاء حساب",platform:"المنصة",heroNote:"تحليلات ومحتوى تعليمي — دون حفظ أموال العملاء أو تنفيذ أوامر تداول تلقائياً.",m1:"نظرة عامة على الأسواق",d1:"نظرة مركزية على الأسواق المختارة وأهم التطورات.",m2:"أبحاث الذكاء الاصطناعي",d2:"تحليلات وسيناريوهات منظمة مع توضيح الافتراضات والمخاطر.",m3:"منطقة العملاء",d3:"مساحة خاصة للملف الشخصي والمحتوى والاشتراك مستقبلاً.",risk:"تنبيه المخاطر: هذه المعاينة ليست نصيحة استثمارية ولا دعوة لشراء أو بيع الأدوات المالية. لا تتوفر هنا بيانات سوق مباشرة أو إشارات تداول حقيقية.",regTitle:"إنشاء حساب",regDesc:"هذه المعاينة لا تجمع بيانات تسجيل حقيقية.",first:"الاسم الأول",last:"اسم العائلة",country:"الدولة",password:"كلمة المرور",privacy:"قرأت إشعار الخصوصية.",terms:"أوافق على شروط الاستخدام.",create:"تجربة المعاينة",already:"لديك حساب بالفعل؟",toLogin:"تسجيل الدخول",loginTitle:"دخول العملاء",loginDesc:"لن يتم تفعيل تسجيل الدخول الحقيقي إلا بعد إعداد خدمة خلفية آمنة.",demoLogin:"فتح لوحة العرض",dashTitle:"لوحة التحكم",demoMode:"وضع تجريبي — لا توجد بيانات حساب حقيقية",logout:"تسجيل الخروج",account:"حالة الحساب",demo:"تجريبي",subscription:"الاشتراك",notActive:"غير نشط",market:"بيانات السوق",placeholder:"غير متصلة بعد",coming:"قسم التحليل — غير متصل بعد.",dashRisk:"هذه معاينة لواجهة المستخدم فقط. لا يوجد تسجيل حقيقي أو حفظ للبيانات أو دفع أو تنفيذ للتداول.",footer:"AI Business Group · معاينة المنصة. قبل الإطلاق العام، يجب مراجعة الخصوصية والعقود واختبارات الأمان وأي متطلبات ترخيص للخدمات المالية."}
+};
+function setLang(l){document.documentElement.lang=l;document.body.classList.toggle('rtl',l==='ar');document.document.documentElement.dir=l==='ar'?'rtl':'ltr';document.querySelectorAll('[data-i]').forEach(e=>{let k=e.dataset.i;if(T[l][k])e.textContent=T[l][k]});}
+function show(id){['home','register','login','dashboard'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));document.querySelectorAll('.navbtn').forEach(x=>x.classList.remove('active'));if(id==='home')homeNav.classList.add('active');if(id==='login')loginNav.classList.add('active');}
+
+import { createClient } from "@supabase/supabase-js";
+const url = import.meta.env.VITE_SUPABASE_URL;
+const key = import.meta.env.VITE_SUPABASE_ANON_KEY;
+const configured = Boolean(url && key);
+const supabase = configured ? createClient(url, key) : null;
+const msg = (s) => alert(s);
+
+function show(id) {
+  ["home","register","login","dashboard"].forEach(x => document.getElementById(x)?.classList.toggle("hidden", x !== id));
+  document.querySelectorAll(".navbtn").forEach(x => x.classList.remove("active"));
+  if (id === "home") document.getElementById("homeNav")?.classList.add("active");
+  if (id === "login") document.getElementById("loginNav")?.classList.add("active");
+}
+function setLang(l) {
+  document.documentElement.lang=l;
+  document.body.classList.toggle("rtl",l==="ar");
+  document.documentElement.dir=l==="ar"?"rtl":"ltr";
+  document.querySelectorAll("[data-i]").forEach(e=>{const k=e.dataset.i;if(T[l]?.[k])e.textContent=T[l][k];});
+}
+window.show=show; window.setLang=setLang;
+function renderUser(user) {
+  const h=document.querySelector("#dashboard h2");
+  if(h) h.textContent=`Willkommen, ${user.user_metadata?.first_name || user.email || ""}`;
+  const mode=document.querySelector("#dashboard [data-i='demoMode']");
+  if(mode) mode.textContent="Angemeldet – persönlicher Kundenbereich";
+  const stat=document.querySelector("#dashboard .stat strong");
+  if(stat) stat.textContent="Aktiv";
+  show("dashboard");
+}
+document.getElementById("registerForm")?.addEventListener("submit",async e=>{
+  e.preventDefault();
+  if(!configured) return msg("Supabase ist noch nicht konfiguriert. Bitte Vercel-Variablen VITE_SUPABASE_URL und VITE_SUPABASE_ANON_KEY ergänzen.");
+  const first=document.getElementById("firstName").value.trim();
+  const last=document.getElementById("lastName").value.trim();
+  const email=document.getElementById("registerEmail").value.trim();
+  const password=document.getElementById("registerPassword").value;
+  const country=document.getElementById("country").value;
+  const btn=e.currentTarget.querySelector("button[type=submit]"); btn.disabled=true;
+  try {
+    const {data,error}=await supabase.auth.signUp({email,password,options:{data:{first_name:first,last_name:last,country}}});
+    if(error) throw error;
+    if(data.session && data.user){msg("Konto erstellt. Du bist angemeldet.");renderUser(data.user);}
+    else {msg("Registrierung gestartet. Bitte bestätige deine E-Mail über den Link in deinem Postfach und melde dich danach an.");show("login");}
+  } catch(err){msg("Registrierung fehlgeschlagen: "+err.message);}
+  finally{btn.disabled=false;}
+});
+document.getElementById("loginForm")?.addEventListener("submit",async e=>{
+  e.preventDefault();
+  if(!configured) return msg("Supabase ist noch nicht konfiguriert. Bitte Vercel-Variablen prüfen.");
+  const email=document.getElementById("loginEmail").value.trim();
+  const password=document.getElementById("loginPassword").value;
+  const btn=e.currentTarget.querySelector("button[type=submit]");btn.disabled=true;
+  try{const {data,error}=await supabase.auth.signInWithPassword({email,password});if(error)throw error;renderUser(data.user);}
+  catch(err){msg("Anmeldung fehlgeschlagen: "+err.message);}
+  finally{btn.disabled=false;}
+});
+document.getElementById("logoutButton")?.addEventListener("click",async()=>{if(supabase)await supabase.auth.signOut();show("home");});
+if(supabase){supabase.auth.getSession().then(({data})=>{if(data.session?.user)renderUser(data.session.user);});}
+setLang("de");

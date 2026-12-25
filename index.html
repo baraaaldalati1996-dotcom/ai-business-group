@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Business Group | Trading Intelligence</title>
+<style>
+:root{--navy:#101a2d;--navy2:#172640;--gold:#c8a96b;--ink:#172033;--muted:#667085;--bg:#f4f6fa;--line:#e6eaf0;--white:#fff;--green:#13845b}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--navy);color:white;padding:18px max(22px,calc((100% - 1160px)/2));display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.04em}.mark{width:38px;height:38px;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;border-radius:10px;font-weight:800}
+nav{display:flex;gap:8px;align-items:center}button,select{font:inherit}button{border:0;border-radius:9px;padding:11px 16px;cursor:pointer;font-weight:650}.navbtn{background:transparent;color:#e8edf6}.navbtn.active{background:#ffffff1a;color:white}.gold{background:var(--gold);color:#172033}.outline{background:white;border:1px solid var(--line);color:var(--ink)}main{max-width:1160px;margin:38px auto;padding:0 22px}
+.hero{background:linear-gradient(120deg,var(--navy),#223b60);color:white;border-radius:20px;padding:42px;display:grid;grid-template-columns:1.4fr .8fr;gap:28px;align-items:center;box-shadow:0 16px 40px #15243a18}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.hero h1{font-size:clamp(30px,4vw,48px);line-height:1.08;margin:12px 0}.hero p{color:#d5deeb;max-width:620px;line-height:1.7}.hero-card{background:#ffffff10;border:1px solid #ffffff22;border-radius:16px;padding:22px}.hero-card strong{font-size:28px;display:block;margin:7px 0}.hero-card small{color:#d5deeb;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}.market-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}.market-card{background:white;border:1px solid var(--line);border-radius:15px;padding:16px;min-width:0}.market-card h3{margin:4px 0 12px}.market-frame{width:100%;height:390px;border:0;border-radius:10px;display:block;background:#f4f6fa}.tile,.panel{background:white;border:1px solid var(--line);border-radius:15px;padding:20px}.tile h3{margin:8px 0}.tile p,.muted{color:var(--muted);line-height:1.55;font-size:14px}.symbol{font-size:22px;color:var(--gold)}
+.authwrap{max-width:520px;margin:30px auto;background:white;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 12px 32px #1720330b}.authwrap h2{margin:0 0 8px}.field{margin:14px 0}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}.field input,.field select{width:100%;padding:12px;border:1px solid #d9dee8;border-radius:9px;background:white}.check{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:var(--muted);margin:13px 0}.full{width:100%;margin-top:8px}.switch{font-size:14px;text-align:center;color:var(--muted);margin-top:16px}.link{background:none;color:#8b6b31;padding:0}
+.dashhead{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:18px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat{background:white;border:1px solid var(--line);padding:18px;border-radius:14px}.stat span{font-size:13px;color:var(--muted)}.stat strong{display:block;font-size:22px;margin-top:8px}.notice{border-left:4px solid var(--gold);background:#fffaf0;padding:14px 16px;border-radius:8px;color:#67532e;font-size:13px;line-height:1.5;margin:18px 0}
+footer{max-width:1160px;margin:28px auto;padding:0 22px 28px;color:var(--muted);font-size:12px;line-height:1.6}
+.hidden{display:none!important}.rtl{direction:rtl;text-align:right}.rtl header,.rtl nav,.rtl .brand,.rtl .dashhead{flex-direction:row-reverse}.rtl .hero{direction:rtl}.rtl .notice{border-left:0;border-right:4px solid var(--gold)}
+@media(max-width:900px){.market-grid{grid-template-columns:1fr}.market-frame{height:420px}}@media(max-width:760px){header{flex-wrap:wrap}.hero{grid-template-columns:1fr;padding:26px}.grid,.stats{grid-template-columns:1fr}.dashhead{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="mark">AB</div><span>AI BUSINESS GROUP</span></div>
+ <nav>
+  <button class="navbtn active" id="homeNav" onclick="show('home')">Start</button>
+  <button class="navbtn" id="loginNav" onclick="show('login')">Login</button>
+  <button class="gold" onclick="show('register')" id="registerNav">Konto erstellen</button>
+  <select id="lang" aria-label="Sprache" onchange="setLang(this.value)" style="padding:9px;border-radius:8px">
+   <option value="de">DE</option><option value="en">EN</option><option value="ar">عربي</option>
+  </select>
+ </nav>
+</header>
+<main>
+<section id="home">
+ <div class="hero">
+  <div><div class="eyebrow" data-i="eyebrow">AI TRADING & MARKET INTELLIGENCE</div>
+   <h1 data-i="headline">Märkte verstehen. Risiken bewusst steuern.</h1>
+   <p data-i="intro">AI Business Group bündelt Marktinformationen, verständliche Analysen und digitale Werkzeuge in einem persönlichen Kundenbereich.</p>
+   <button class="gold" onclick="show('register')" data-i="cta">Zugang erstellen</button>
+  </div>
+  <div class="hero-card"><div class="eyebrow" data-i="platform">PLATTFORM</div><strong>Research first.</strong><small data-i="heroNote">Analysen und Lerninhalte – keine Verwahrung von Kundengeldern und keine automatische Orderausführung.</small></div>
+ </div>
+ <div class="grid">
+  <div class="tile"><div class="symbol">◈</div><h3 data-i="m1">Marktübersicht</h3><p data-i="d1">Ein zentraler Überblick über ausgewählte Märkte und wichtige Entwicklungen.</p></div>
+  <div class="tile"><div class="symbol">⌁</div><h3 data-i="m2">KI-Research</h3><p data-i="d2">Strukturierte Analysen und Szenarien mit transparenten Annahmen und Risikohinweisen.</p></div>
+  <div class="tile"><div class="symbol">◇</div><h3 data-i="m3">Kundenbereich</h3><p data-i="d3">Ein geschützter Bereich für Profil, Inhalte und später ein verwaltetes Abonnement.</p></div>
+ </div>
+ <div class="notice" data-i="risk">Risikohinweis: Inhalte dieser Vorschau sind keine Anlageberatung und keine Aufforderung zum Kauf oder Verkauf von Finanzinstrumenten. Es werden hier keine echten Marktdaten oder Handelssignale bereitgestellt.</div>
+</section>
+<section id="register" class="hidden">
+ <div class="authwrap"><h2 data-i="regTitle">Konto erstellen</h2><p class="muted" data-i="regDesc">Registriere dich mit deiner E-Mail-Adresse. Bestätige gegebenenfalls den Link in deinem Postfach.</p>
+  <form id="registerForm">
+   <div class="field"><label data-i="first">Vorname</label><input id="firstName" required autocomplete="given-name" placeholder="Vorname"></div>
+   <div class="field"><label data-i="last">Nachname</label><input id="lastName" required autocomplete="family-name" placeholder="Nachname"></div>
+   <div class="field"><label>E-Mail</label><input id="registerEmail" type="email" required autocomplete="email" placeholder="name@beispiel.de"></div>
+   <div class="field"><label data-i="country">Land</label><select id="country" required><option value="">–</option><option>Deutschland</option><option>Österreich</option><option>Schweiz</option><option>Kuwait</option><option>Andere</option></select></div>
+   <div class="field"><label data-i="password">Passwort</label><input id="registerPassword" type="password" required minlength="12" autocomplete="new-password" placeholder="Mindestens 12 Zeichen"></div>
+   <label class="check"><input type="checkbox" required><span data-i="privacy">Ich habe die Datenschutzhinweise gelesen.</span></label>
+   <label class="check"><input type="checkbox" required><span data-i="terms">Ich akzeptiere die Nutzungsbedingungen.</span></label>
+   <button class="gold full" type="submit" data-i="create">Konto sicher erstellen</button>
+  </form><div class="switch"><span data-i="already">Schon ein Konto?</span> <button class="link" onclick="show('login')" data-i="toLogin">Zum Login</button></div>
+ </div>
+</section>
+<section id="login" class="hidden">
+ <div class="authwrap"><h2 data-i="loginTitle">Kunden-Login</h2><p class="muted" data-i="loginDesc">Melde dich mit deinem registrierten Konto an.</p>
+  <form id="loginForm"><div class="field"><label>E-Mail</label><input id="loginEmail" type="email" required autocomplete="email" placeholder="name@beispiel.de"></div><div class="field"><label data-i="password">Passwort</label><input id="loginPassword" type="password" required autocomplete="current-password"></div><button class="gold full" type="submit" data-i="demoLogin">Anmelden</button></form>
+ </div>
+</section>
+<section id="dashboard" class="hidden">
+ <div class="dashhead"><div><div class="eyebrow">AI BUSINESS GROUP</div><h2 data-i="dashTitle">Dein Dashboard</h2><div class="muted" data-i="demoMode">Demomodus – keine echten Kontodaten</div></div><button class="outline" id="logoutButton" data-i="logout">Abmelden</button></div>
+ <div class="stats"><div class="stat"><span data-i="account">Kontostatus</span><strong data-i="demo">Demo</strong></div><div class="stat"><span data-i="subscription">Abonnement</span><strong data-i="notActive">Nicht aktiv</strong></div><div class="stat"><span data-i="market">Marktdaten</span><strong data-i="placeholder">Noch nicht verbunden</strong></div></div>
+ <div class="market-grid"><article class="market-card"><h3>Gold · XAU/USD</h3><div id="chart-gold"></div></article><article class="market-card"><h3>NASDAQ 100</h3><div id="chart-nasdaq"></div></article><article class="market-card"><h3>Bitcoin · BTC/USDT</h3><div id="chart-bitcoin"></div></article></div>
+ <div class="notice" data-i="dashRisk">Marktdaten werden über TradingView eingebettet. Keine Anlageberatung, keine Verwahrung von Kundengeldern und keine automatische Handelsausführung.</div>
+</section>
+</main>
+<footer data-i="footer">AI Business Group · Plattformvorschau. Vor einem öffentlichen Angebot sind unter anderem Datenschutz, Vertragsunterlagen, Sicherheitsprüfung und die mögliche Erlaubnispflicht von Finanzdienstleistungen rechtlich zu klären.</footer>
+<script type="module" src="/src/main.js"></script>
+</body></html>
