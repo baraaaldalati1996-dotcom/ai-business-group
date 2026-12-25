@@ -1,80 +1,180 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI Business Group | Trading Intelligence</title>
-<style>
-:root{--navy:#101a2d;--navy2:#172640;--gold:#c8a96b;--ink:#172033;--muted:#667085;--bg:#f4f6fa;--line:#e6eaf0;--white:#fff;--green:#13845b}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
-header{background:var(--navy);color:white;padding:18px max(22px,calc((100% - 1160px)/2));display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.04em}.mark{width:38px;height:38px;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;border-radius:10px;font-weight:800}
-nav{display:flex;gap:8px;align-items:center}button,select{font:inherit}button{border:0;border-radius:9px;padding:11px 16px;cursor:pointer;font-weight:650}.navbtn{background:transparent;color:#e8edf6}.navbtn.active{background:#ffffff1a;color:white}.gold{background:var(--gold);color:#172033}.outline{background:white;border:1px solid var(--line);color:var(--ink)}main{max-width:1160px;margin:38px auto;padding:0 22px}
-.hero{background:linear-gradient(120deg,var(--navy),#223b60);color:white;border-radius:20px;padding:42px;display:grid;grid-template-columns:1.4fr .8fr;gap:28px;align-items:center;box-shadow:0 16px 40px #15243a18}
-.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.hero h1{font-size:clamp(30px,4vw,48px);line-height:1.08;margin:12px 0}.hero p{color:#d5deeb;max-width:620px;line-height:1.7}.hero-card{background:#ffffff10;border:1px solid #ffffff22;border-radius:16px;padding:22px}.hero-card strong{font-size:28px;display:block;margin:7px 0}.hero-card small{color:#d5deeb;line-height:1.6}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}.market-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}.market-card{background:white;border:1px solid var(--line);border-radius:15px;padding:16px;min-width:0}.market-card h3{margin:4px 0 12px}.market-frame{width:100%;height:390px;border:0;border-radius:10px;display:block;background:#f4f6fa}.tile,.panel{background:white;border:1px solid var(--line);border-radius:15px;padding:20px}.tile h3{margin:8px 0}.tile p,.muted{color:var(--muted);line-height:1.55;font-size:14px}.symbol{font-size:22px;color:var(--gold)}
-.authwrap{max-width:520px;margin:30px auto;background:white;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 12px 32px #1720330b}.authwrap h2{margin:0 0 8px}.field{margin:14px 0}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}.field input,.field select{width:100%;padding:12px;border:1px solid #d9dee8;border-radius:9px;background:white}.check{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:var(--muted);margin:13px 0}.full{width:100%;margin-top:8px}.switch{font-size:14px;text-align:center;color:var(--muted);margin-top:16px}.link{background:none;color:#8b6b31;padding:0}
-.dashhead{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:18px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat{background:white;border:1px solid var(--line);padding:18px;border-radius:14px}.stat span{font-size:13px;color:var(--muted)}.stat strong{display:block;font-size:22px;margin-top:8px}.notice{border-left:4px solid var(--gold);background:#fffaf0;padding:14px 16px;border-radius:8px;color:#67532e;font-size:13px;line-height:1.5;margin:18px 0}
-footer{max-width:1160px;margin:28px auto;padding:0 22px 28px;color:var(--muted);font-size:12px;line-height:1.6}
-.hidden{display:none!important}.rtl{direction:rtl;text-align:right}.rtl header,.rtl nav,.rtl .brand,.rtl .dashhead{flex-direction:row-reverse}.rtl .hero{direction:rtl}.rtl .notice{border-left:0;border-right:4px solid var(--gold)}
-@media(max-width:900px){.market-grid{grid-template-columns:1fr}.market-frame{height:420px}}@media(max-width:760px){header{flex-wrap:wrap}.hero{grid-template-columns:1fr;padding:26px}.grid,.stats{grid-template-columns:1fr}.dashhead{align-items:flex-start;flex-direction:column}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="ALKAFI BUSINESS GROUP – Innovation, Technologie und internationale Geschäftsmodelle.">
+  <title>ALKAFI BUSINESS GROUP</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1220;
+      color: #f8fafc;
+      line-height: 1.7;
+    }
+    header {
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      border-bottom: 1px solid #263247;
+    }
+    .logo { color: #d6ad62; font-weight: bold; letter-spacing: 2px; }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; }
+    nav a:hover { color: #d6ad62; }
+    .hero {
+      min-height: 540px;
+      padding: 100px 9%;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(135deg, #0b1220, #203650);
+    }
+    .hero-content { max-width: 850px; }
+    .eyebrow { color: #d6ad62; letter-spacing: 4px; margin-bottom: 20px; }
+    h1 { font-size: clamp(38px, 6vw, 68px); line-height: 1.15; margin-bottom: 25px; }
+    h1 span { color: #d6ad62; }
+    p { color: #a8b3c5; }
+    .hero p { font-size: 18px; margin-bottom: 30px; max-width: 650px; }
+    .btn {
+      display: inline-block;
+      background: #d6ad62;
+      color: #101827;
+      padding: 13px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    section { padding: 80px 9%; }
+    .section-title { text-align: center; margin-bottom: 40px; }
+    .section-title h2 { font-size: 34px; margin-bottom: 12px; }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+    .service {
+      background: #121e30;
+      border: 1px solid #26364c;
+      border-radius: 10px;
+      padding: 28px;
+    }
+    .service h3 { color: #d6ad62; margin: 12px 0; }
+    .symbol { font-size: 32px; }
+    .about { background: #101a2a; text-align: center; }
+    .about-content { max-width: 800px; margin: auto; }
+    .about p { margin-top: 20px; }
+    .contact { text-align: center; }
+    .contact p { margin: 15px auto; max-width: 600px; }
+    footer {
+      padding: 25px;
+      text-align: center;
+      border-top: 1px solid #263247;
+      color: #a8b3c5;
+    }
+    @media (max-width: 600px) {
+      header { justify-content: center; }
+      nav { justify-content: center; }
+    }
+  </style>
 </head>
 <body>
+
 <header>
- <div class="brand"><div class="mark">AB</div><span>AI BUSINESS GROUP</span></div>
- <nav>
-  <button class="navbtn active" id="homeNav" onclick="show('home')">Start</button>
-  <button class="navbtn" id="loginNav" onclick="show('login')">Login</button>
-  <button class="gold" onclick="show('register')" id="registerNav">Konto erstellen</button>
-  <select id="lang" aria-label="Sprache" onchange="setLang(this.value)" style="padding:9px;border-radius:8px">
-   <option value="de">DE</option><option value="en">EN</option><option value="ar">عربي</option>
-  </select>
- </nav>
+  <div class="logo">ALKAFI BUSINESS GROUP</div>
+  <nav>
+    <a href="#home">Startseite</a>
+    <a href="#services">Geschäftsbereiche</a>
+    <a href="#about">Über uns</a>
+    <a href="#contact">Kontakt</a>
+  </nav>
 </header>
+
 <main>
-<section id="home">
- <div class="hero">
-  <div><div class="eyebrow" data-i="eyebrow">AI TRADING & MARKET INTELLIGENCE</div>
-   <h1 data-i="headline">Märkte verstehen. Risiken bewusst steuern.</h1>
-   <p data-i="intro">AI Business Group bündelt Marktinformationen, verständliche Analysen und digitale Werkzeuge in einem persönlichen Kundenbereich.</p>
-   <button class="gold" onclick="show('register')" data-i="cta">Zugang erstellen</button>
-  </div>
-  <div class="hero-card"><div class="eyebrow" data-i="platform">PLATTFORM</div><strong>Research first.</strong><small data-i="heroNote">Analysen und Lerninhalte – keine Verwahrung von Kundengeldern und keine automatische Orderausführung.</small></div>
- </div>
- <div class="grid">
-  <div class="tile"><div class="symbol">◈</div><h3 data-i="m1">Marktübersicht</h3><p data-i="d1">Ein zentraler Überblick über ausgewählte Märkte und wichtige Entwicklungen.</p></div>
-  <div class="tile"><div class="symbol">⌁</div><h3 data-i="m2">KI-Research</h3><p data-i="d2">Strukturierte Analysen und Szenarien mit transparenten Annahmen und Risikohinweisen.</p></div>
-  <div class="tile"><div class="symbol">◇</div><h3 data-i="m3">Kundenbereich</h3><p data-i="d3">Ein geschützter Bereich für Profil, Inhalte und später ein verwaltetes Abonnement.</p></div>
- </div>
- <div class="notice" data-i="risk">Risikohinweis: Inhalte dieser Vorschau sind keine Anlageberatung und keine Aufforderung zum Kauf oder Verkauf von Finanzinstrumenten. Es werden hier keine echten Marktdaten oder Handelssignale bereitgestellt.</div>
-</section>
-<section id="register" class="hidden">
- <div class="authwrap"><h2 data-i="regTitle">Konto erstellen</h2><p class="muted" data-i="regDesc">Registriere dich mit deiner E-Mail-Adresse. Bestätige gegebenenfalls den Link in deinem Postfach.</p>
-  <form id="registerForm">
-   <div class="field"><label data-i="first">Vorname</label><input id="firstName" required autocomplete="given-name" placeholder="Vorname"></div>
-   <div class="field"><label data-i="last">Nachname</label><input id="lastName" required autocomplete="family-name" placeholder="Nachname"></div>
-   <div class="field"><label>E-Mail</label><input id="registerEmail" type="email" required autocomplete="email" placeholder="name@beispiel.de"></div>
-   <div class="field"><label data-i="country">Land</label><select id="country" required><option value="">–</option><option>Deutschland</option><option>Österreich</option><option>Schweiz</option><option>Kuwait</option><option>Andere</option></select></div>
-   <div class="field"><label data-i="password">Passwort</label><input id="registerPassword" type="password" required minlength="12" autocomplete="new-password" placeholder="Mindestens 12 Zeichen"></div>
-   <label class="check"><input type="checkbox" required><span data-i="privacy">Ich habe die Datenschutzhinweise gelesen.</span></label>
-   <label class="check"><input type="checkbox" required><span data-i="terms">Ich akzeptiere die Nutzungsbedingungen.</span></label>
-   <button class="gold full" type="submit" data-i="create">Konto sicher erstellen</button>
-  </form><div class="switch"><span data-i="already">Schon ein Konto?</span> <button class="link" onclick="show('login')" data-i="toLogin">Zum Login</button></div>
- </div>
-</section>
-<section id="login" class="hidden">
- <div class="authwrap"><h2 data-i="loginTitle">Kunden-Login</h2><p class="muted" data-i="loginDesc">Melde dich mit deinem registrierten Konto an.</p>
-  <form id="loginForm"><div class="field"><label>E-Mail</label><input id="loginEmail" type="email" required autocomplete="email" placeholder="name@beispiel.de"></div><div class="field"><label data-i="password">Passwort</label><input id="loginPassword" type="password" required autocomplete="current-password"></div><button class="gold full" type="submit" data-i="demoLogin">Anmelden</button></form>
- </div>
-</section>
-<section id="dashboard" class="hidden">
- <div class="dashhead"><div><div class="eyebrow">AI BUSINESS GROUP</div><h2 data-i="dashTitle">Dein Dashboard</h2><div class="muted" data-i="demoMode">Demomodus – keine echten Kontodaten</div></div><button class="outline" id="logoutButton" data-i="logout">Abmelden</button></div>
- <div class="stats"><div class="stat"><span data-i="account">Kontostatus</span><strong data-i="demo">Demo</strong></div><div class="stat"><span data-i="subscription">Abonnement</span><strong data-i="notActive">Nicht aktiv</strong></div><div class="stat"><span data-i="market">Marktdaten</span><strong data-i="placeholder">Noch nicht verbunden</strong></div></div>
- <div class="market-grid"><article class="market-card"><h3>Gold · XAU/USD</h3><div id="chart-gold"></div></article><article class="market-card"><h3>NASDAQ 100</h3><div id="chart-nasdaq"></div></article><article class="market-card"><h3>Bitcoin · BTC/USDT</h3><div id="chart-bitcoin"></div></article></div>
- <div class="notice" data-i="dashRisk">Marktdaten werden über TradingView eingebettet. Keine Anlageberatung, keine Verwahrung von Kundengeldern und keine automatische Handelsausführung.</div>
-</section>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="eyebrow">INNOVATION · TECHNOLOGY · BUSINESS</div>
+      <h1>Die Zukunft des Geschäfts beginnt <span>hier.</span></h1>
+      <p>
+        Wir verbinden künstliche Intelligenz, digitale Technologien
+        und innovative Geschäftsmodelle, um neue Möglichkeiten
+        für Unternehmen und Menschen zu schaffen.
+      </p>
+      <a href="#services" class="btn">Unsere Geschäftsbereiche entdecken</a>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="section-title">
+      <h2>Unsere Geschäftsbereiche</h2>
+      <p>Innovative Lösungen für eine digitale Zukunft.</p>
+    </div>
+
+    <div class="services">
+      <article class="service">
+        <div class="symbol">🤖</div>
+        <h3>KI & Automatisierung</h3>
+        <p>Intelligente digitale Systeme und KI-gestützte Automatisierung für moderne Geschäftsprozesse.</p>
+      </article>
+
+      <article class="service">
+        <div class="symbol">🌐</div>
+        <h3>Digitale Lösungen</h3>
+        <p>Entwicklung digitaler Plattformen, Webseiten und moderner Online-Dienstleistungen.</p>
+      </article>
+
+      <article class="service">
+        <div class="symbol">🛒</div>
+        <h3>E-Commerce</h3>
+        <p>Innovative Online-Geschäftsmodelle, digitale Vertriebskanäle und internationale Märkte.</p>
+      </article>
+
+      <article class="service">
+        <div class="symbol">🤝</div>
+        <h3>Business Development</h3>
+        <p>Vernetzung von Unternehmen, Entwicklung neuer Geschäftsideen und internationale Kooperationen.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-content">
+      <div class="eyebrow">ABOUT ALKAFI</div>
+      <h2>Eine Gruppe. Viele Möglichkeiten.</h2>
+      <p>
+        ALKAFI BUSINESS GROUP steht für Innovation,
+        Unternehmertum und digitale Transformation.
+        Unser Ziel ist es, unterschiedliche Geschäftsbereiche
+        unter einer gemeinsamen Unternehmensmarke zu verbinden
+        und zukunftsorientierte Lösungen zu entwickeln.
+      </p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="eyebrow">LET'S CONNECT</div>
+    <h2>Lass uns gemeinsam Zukunft gestalten.</h2>
+    <p>
+      Du möchtest mit uns zusammenarbeiten oder hast
+      eine interessante Geschäftsidee? Wir freuen uns
+      auf deine Anfrage.
+    </p>
+      <p>Unsere Kontaktmöglichkeiten werden hier ergänzt.</p>
+  </section>
 </main>
-<footer data-i="footer">AI Business Group · Plattformvorschau. Vor einem öffentlichen Angebot sind unter anderem Datenschutz, Vertragsunterlagen, Sicherheitsprüfung und die mögliche Erlaubnispflicht von Finanzdienstleistungen rechtlich zu klären.</footer>
-<script type="module" src="/src/main.js"></script>
-</body></html>
+
+<footer>
+  © <span id="year"></span> ALKAFI BUSINESS GROUP. Alle Rechte vorbehalten.
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
