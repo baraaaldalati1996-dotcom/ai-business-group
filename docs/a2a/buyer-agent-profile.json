@@ -1,0 +1,21 @@
+{
+  "agent_id": "alkafi-demo-buyer-agent",
+  "role": "buyer",
+  "description": "Creates bounded requests for digital services and evaluates seller quotes against budget and delivery constraints.",
+  "capabilities": [
+    "discover_seller_agent_cards",
+    "request_quote",
+    "validate_service_type",
+    "validate_budget",
+    "validate_delivery_deadline",
+    "request_human_approval"
+  ],
+  "safety": {
+    "auto_accept_quotes": false,
+    "may_create_contract": false,
+    "may_execute_payment": false,
+    "may_hold_customer_funds": false
+  },
+  "protocol_target": "A2A 1.0.0",
+  "status": "design_profile_not_published"
+}
