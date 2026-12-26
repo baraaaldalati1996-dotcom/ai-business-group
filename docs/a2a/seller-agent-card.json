@@ -1,0 +1,35 @@
+{
+  "name": "Alkafi Demo Seller Agent",
+  "description": "Demo seller agent that returns structured quotes for digital market-research services. It does not accept payments or fulfil real orders.",
+  "version": "0.1.0",
+  "protocolVersion": "1.0.0",
+  "preferredTransport": "JSONRPC",
+  "url": "https://example.invalid/a2a/seller",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "quote-digital-market-research",
+      "name": "Quote digital market research",
+      "description": "Returns a non-binding demo quote with price, currency, delivery window and terms.",
+      "tags": [
+        "digital-services",
+        "market-research",
+        "quoting"
+      ],
+      "examples": [
+        "Quote a market-entry research brief with a maximum budget and delivery deadline."
+      ]
+    }
+  ]
+}
