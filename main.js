@@ -62,6 +62,10 @@ async function loadSellerRequests(){
   form.addEventListener("submit",async ev=>{
    ev.preventDefault();const f=ev.currentTarget;const b=f.querySelector("button");b.disabled=true;
    try{const price=Math.round(Number(f.elements.price.value)*100);const days=Number(f.elements.days.value);const terms=f.elements.terms.value.trim();
+    if(!Number.isFinite(price)||price<1||!Number.isInteger(days)||days<1||days>365||terms.length<10)throw new Error("Bitte Preis, Lieferzeit und Angebotsbedingungen korrekt ausfüllen.");
+    const {data:existing,error:checkError}=await supabase.from("a2a_quotes").select("id").eq("deal_request_id",r.id).eq("seller_agent_id",sellerAgent.id).limit(1);
+    if(checkError)throw checkError;
+    if(existing?.length)throw new Error("Für diese Anfrage hast du bereits ein Angebot abgegeben.");
     const {error:insertError}=await supabase.from("a2a_quotes").insert({deal_request_id:r.id,seller_agent_id:sellerAgent.id,created_by:currentUser.id,price_cents:price,currency:"eur",delivery_days:days,terms,status:price<=r.max_budget_cents&&days<=r.delivery_deadline_days?"within_constraints":"submitted"});
     if(insertError)throw insertError;f.querySelector("p").textContent="Angebot übermittelt. Die Käuferseite kann es prüfen; es entsteht kein Vertrag.";f.reset();
    }catch(err){f.querySelector("p").textContent="Fehler: "+err.message;}finally{b.disabled=false;}
