@@ -69,7 +69,8 @@ async function loadSellerRequests(){
   card.append(title,desc,meta,form);host.append(card);
  }
 }
-\nasync function loadRequests(){
+
+async function loadRequests(){
  const host=$("myDealRequests");if(!host||!currentUser)return;
  const {data,error}=await supabase.from("a2a_deal_requests").select("id,service_type,description,max_budget_cents,currency,delivery_deadline_days,status,created_at").eq("created_by",currentUser.id).order("created_at",{ascending:false});
  if(error){host.textContent="Anfragen konnten nicht geladen werden: "+error.message;return;}
