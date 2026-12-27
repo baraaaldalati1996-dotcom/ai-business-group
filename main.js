@@ -34,23 +34,8 @@ document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
   document.querySelectorAll("[data-lang]").forEach(e => {
     e.classList.toggle("active", e.dataset.lang === l);
   });
-  const dash=document.getElementById("dashboard");
-  if(dash && !dash.classList.contains("hidden")){document.querySelectorAll(".market-frame").forEach(f=>{const u=new URL(f.src);u.searchParams.set("locale",l);f.src=u.toString();});}
 }
-function show(id){['home','register','login','dashboard'].forEach(x=>document.getElementById(x)?.classList.toggle('hidden',x!==id));document.querySelectorAll('.navbtn').forEach(x=>x.classList.remove('active'));if(id==='home')document.getElementById('homeNav')?.classList.add('active');if(id==='login')document.getElementById('loginNav')?.classList.add('active');if(id==='dashboard')renderMarketCharts();window.scrollTo({top:0,behavior:'smooth'});}
-function renderMarketCharts(){
-  const charts=[['chart-gold','OANDA:XAUUSD'],['chart-nasdaq','NASDAQ:NDX'],['chart-bitcoin','BINANCE:BTCUSDT']];
-  const locale=document.documentElement.lang==='ar'?'ar':document.documentElement.lang==='en'?'en':'de';
-  for(const [id,symbol] of charts){
-    const host=document.getElementById(id); if(!host || host.dataset.loaded==='true') continue;
-    const frame=document.createElement('iframe');
-    const params=new URLSearchParams({symbol,interval:'60',hidesidetoolbar:'0',symboledit:'0',saveimage:'0',toolbarbg:'f1f3f6',theme:'light',style:'1',timezone:'Europe/Berlin',withdateranges:'1',hideideas:'1',locale});
-    frame.src='https://www.tradingview.com/widgetembed/?'+params.toString();
-    frame.className='market-frame'; frame.title=symbol+' live chart'; frame.loading='lazy'; frame.referrerPolicy='no-referrer-when-downgrade';
-    host.appendChild(frame); host.dataset.loaded='true';
-  }
-}
-
+function show(id){['home','register','login','dashboard'].forEach(x=>document.getElementById(x)?.classList.toggle('hidden',x!==id));document.querySelectorAll('.navbtn').forEach(x=>x.classList.remove('active'));if(id==='home')document.getElementById('homeNav')?.classList.add('active');if(id==='login')document.getElementById('loginNav')?.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
 import { createClient } from "@supabase/supabase-js";
 const url = import.meta.env.VITE_SUPABASE_URL;
 const key = import.meta.env.VITE_SUPABASE_ANON_KEY;
@@ -61,13 +46,9 @@ const msg = (s) => alert(s);
 window.show=show; window.setLang=setLang;
 function renderUser(user) {
   const h=document.querySelector("#dashboard h2");
-  if(h) h.textContent=`Willkommen, ${user.user_metadata?.first_name || user.email || ""}`;
+  if(h) h.textContent="Willkommen, "+(user.user_metadata?.first_name || user.email || "");
   const mode=document.querySelector("#dashboard [data-i='demoMode']");
-  if(mode) mode.textContent="Angemeldet – persönlicher Kundenbereich";
-  const stat=document.querySelector("#dashboard .stat strong");
-  if(stat) stat.textContent="Aktiv";
-  const market=document.querySelector("#dashboard .stats .stat:last-child strong");
-  if(market) market.textContent="TradingView";
+  if(mode) mode.textContent="Angemeldet – dein persönlicher AI DealBridge Bereich";
   show("dashboard");
 }
 document.getElementById("registerForm")?.addEventListener("submit",async e=>{
