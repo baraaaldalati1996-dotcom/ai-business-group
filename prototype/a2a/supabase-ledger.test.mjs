@@ -8,7 +8,7 @@ function mockFetch(steps) {
     calls.push({ url, init });
     const step = steps.shift();
     assert.ok(step, "unexpected fetch call");
-    assert.equal(init.method, step.method);
+    assert.equal(init?.method || 'GET', step.method);
     return { ok: step.ok ?? true, status: step.status ?? 200, json: async () => step.body };
   };
   return { fetchImpl, calls };
